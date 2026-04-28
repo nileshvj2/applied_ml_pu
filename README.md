@@ -6,6 +6,8 @@ A collection of machine learning projects covering regression, classification, c
 
 ### Week 1 — Regression & Classification
 
+📖 [Summarized Notes: Supervised Learning — Linear & Logistic Regression](wk1_supervised_learning.md)
+
 | Notebook | Description |
 |----------|-------------|
 | `wk1_linear_ad_revenue_prediction.ipynb` | Uses **Linear Regression** to predict revenue from advertising spend. Models the relationship between ad budget and revenue for a smartwatch startup. |
@@ -21,11 +23,15 @@ A collection of machine learning projects covering regression, classification, c
 
 ### Week 3 — Clustering
 
+📖 [Summarized Notes: Unsupervised Learning & Clustering](wk3_unsupervised_learning_clustering.md)
+
 | Notebook | Description |
 |----------|-------------|
 | `wk3_k-means_clustering.ipynb` | Applies **K-Means Clustering** for image color quantization. Reduces the number of colors in an image by grouping similar pixel values into clusters. |
 
 ### Week 4 — Dimensionality Reduction
+
+📖 [Summarized Notes: Dimensionality Reduction & PCA](wk4_dimensionality_reduction.md)
 
 | Notebook | Description |
 |----------|-------------|
@@ -33,11 +39,15 @@ A collection of machine learning projects covering regression, classification, c
 
 ### Week 5 — Support Vector Machines
 
+📖 [Summarized Notes: Support Vector Machines (SVM)](wk5_support_vector_machines.md)
+
 | Notebook | Description |
 |----------|-------------|
 | `wk5_support_vector_machine_iris.ipynb` | Uses a **Support Vector Machine (SVM)** to classify Iris plant species (Setosa vs. Versicolor) based on sepal and petal measurements. Includes model evaluation with confusion matrix and classification report. |
 
 ### Week 7 — Deep Learning
+
+📖 [Summarized Notes: Neural Networks — FCNN, CNN, RNN & GAN](wk7_neural_networks.md)
 
 | Notebook | Description |
 |----------|-------------|
